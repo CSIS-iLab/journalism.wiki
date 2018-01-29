@@ -7,7 +7,6 @@ This also included an example story that is listed as “Private”, so it canno
 One Issue post per session. This included details about each session and the topic studied. To include PDFs (i.e. the agenda):
 1. Upload the agenda PDF to the Media Library (located on the Left sidebar)
 2. Click on the PDF file in the Media Library and copy the URL from the “Attachment Details”
-
 3. In the Issue post, include the following shortcode below the description of the Issue [pdf url=“[insert the copied URL here]“ title=“[title of the document]“ updated=“[date the PDF was updated]“]
 
 ### Testimonials
