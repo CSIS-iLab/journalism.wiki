@@ -1,4 +1,3 @@
-## Changing Content
 ### Stories
 The students’ story posts. 
 
