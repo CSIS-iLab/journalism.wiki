@@ -2,26 +2,26 @@
 
 [Row](Story-Elements#row)
 
-[Section](#section)
+[Section](Story-Elements#section)
 
-[Post Header](#postheader)
+[Post Header](Story-Elements#post-header)
 
-[Text Block](#textblock)
+[Text Block](Story-Elements#text-block)
 
-[Blockquote](#blockquote)
+[Blockquote](Story-Elements#blockquote)
 
-[Character Detail](#characterdetail)
+[Character Detail](Story-Elements#character-detail)
 
-[Transcript](#transcript)
+[Transcript](Story-Elements#transcript)
 
-[Single Image](#singleimage)
+[Single Image](Story-Elements#single-image)
 
-[Image Group](#imagegroup)
+[Image Group](Story-Elements#image-group)
 
-[Text Over Image](#textoverimage)
+[Text Over Image](Story-Elements#text-over-image)
 
-[Video Player](#videoplayer)
+[Video Player](Story-Elements#video-player)
 
-[Audio Player](#audioplayer)
+[Audio Player](Story-Elements#audio-player)
 
-[Raw HTML](#rawhtml)
+[Raw HTML](Story-Elements#raw-html)
