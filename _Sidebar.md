@@ -2,9 +2,9 @@
 
 **STRUCTURE**
 
-[Row](Story-Elements#--row)
+[Row](Story-Elements#-row)
 
-[Section](Story-Elements#--section)
+[Section](Story-Elements#-section)
 
 ***
 
