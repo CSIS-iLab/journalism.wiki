@@ -16,6 +16,8 @@
 
 [Character Detail](Story-Elements#-character-detail)
 
+[Empty Space](Story-Elements#-empty-space)
+
 [Image, Single](Story-Elements#-single-image)
 
 [Image, Double](Story-Elements#-image-group)
