@@ -1,12 +1,14 @@
 ### Jump to Page Elements
 
-***
+**STRUCTURE**
 
 [Row](Story-Elements#row)
 
 [Section](Story-Elements#section)
 
 ***
+
+**CONTENT**
 
 [Audio Player](Story-Elements#audio-player)
 
