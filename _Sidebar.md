@@ -1,27 +1,34 @@
 ### Jump to Page Elements
 
+**Structure**
+
 [Row](Story-Elements#row)
 
 [Section](Story-Elements#section)
 
-[Post Header](Story-Elements#post-header)
+**Content**
 
-[Text Block](Story-Elements#text-block)
+[Audio Player](Story-Elements#audio-player)
 
 [Blockquote](Story-Elements#blockquote)
 
 [Character Detail](Story-Elements#character-detail)
 
+[Image, Single](Story-Elements#single-image)
+
+[Image, Double](Story-Elements#image-group)
+
+[Image, Text Overlay](Story-Elements#text-over-image)
+
+[Post Header](Story-Elements#post-header)
+
+[Raw HTML](Story-Elements#raw-html)
+
+[Text Block](Story-Elements#text-block)
+
 [Transcript](Story-Elements#transcript)
-
-[Single Image](Story-Elements#single-image)
-
-[Image Group](Story-Elements#image-group)
-
-[Text Over Image](Story-Elements#text-over-image)
 
 [Video Player](Story-Elements#video-player)
 
-[Audio Player](Story-Elements#audio-player)
 
-[Raw HTML](Story-Elements#raw-html)
+
