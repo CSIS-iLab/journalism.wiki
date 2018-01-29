@@ -1,6 +1,6 @@
 ### Jump to Page Elements
 
-[Row](#row)
+[Row](Story-Elements#row)
 
 [Section](#section)
 
