@@ -17,7 +17,7 @@ Stories use WPBakery Page Builder to layout page elements.
 
 There are two elements that act as buckets for all content in the article: _Row_ and _Section_.
 
-### <img src="https://user-images.githubusercontent.com/13002217/35536658-7b59a6a8-0515-11e8-8c12-a5cfd8c31e08.png" width="20">  Row
+### <img src="https://user-images.githubusercontent.com/13002217/35536658-7b59a6a8-0515-11e8-8c12-a5cfd8c31e08.png" width="20"> Row
 
 “Row“ is the main container element.
 Across the top of a row, tabs include:
@@ -41,7 +41,9 @@ Each Row automatically includes a Column. And each Column appears as a gray box 
 - Prepend a content element to the Column
 - Edit the Column settings (DO NOT USE)
 - Delete Column
+
 <br><br>
+
 ### <img src="https://user-images.githubusercontent.com/13002217/35536659-7b68b170-0515-11e8-8761-619096138eb5.png" width="20"> Section
 
 “Section“ is root largest container element that allows you to ‘group’ several rows. You can insert section into root canvas only (section element can not be inserted into any other element, including row). All content in the Section element must be contained inside row elements. If add a title to a section, that name will be added to the dropdown list of links at the top of the published page (titled “Sections”), allowing the user to jump to various areas of the story easily from anywhere on the page. 
@@ -151,7 +153,7 @@ The Character Detail highlights important personalities. This block appears to t
 <br><br>
 
 
-### <img src="https://user-images.githubusercontent.com/13002217/35536652-7b03d5d4-0515-11e8-8218-7fee109233ec.png" width="20"> Dialogue/Transcript
+### <img src="https://user-images.githubusercontent.com/13002217/35536652-7b03d5d4-0515-11e8-8218-7fee109233ec.png" width="20"> Transcript
 
 This element allows you to highlight content such as interviews or transcripts.
 
