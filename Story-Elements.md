@@ -18,46 +18,87 @@ Stories use WPBakery Page Builder to layout page elements.
 There are two elements that act as buckets for all content in the article: _Row_ and _Section_.
 
 ### Row
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536658-7b59a6a8-0515-11e8-8c12-a5cfd8c31e08.png)
+
 “Row“ is the main container element.
 Across the top of a row, tabs include:
-A. Drag and drop 
-B. Column layout (DO NOT USE)
-C. Add an empty column below. (DO NOT USE)
-D. Hide Row content from view while editing.
-E. Edit Row settings (DO NOT USE)
-F. Duplicate Row and all its contents
-G. Delete Row and all its contents
 
-Each Row automatically includes a Column. And each Column appears as a gray box that holding content. However, because we are not using the Column functionality, it is best to have only ONE Column per Row. The Column options include
-A. Prepend a content element to the Column
-B. Edit the Column settings (DO NOT USE)
-C. Delete Column
+![alt text](https://user-images.githubusercontent.com/13002217/35536665-7be43dae-0515-11e8-91f8-ec2408435fef.png)
+Drag and drop 
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536645-7aade71e-0515-11e8-8bb3-628467e9eed7.png)
+Column layout (DO NOT USE)
+
+![alt text]()
+Add an empty column below. (DO NOT USE)
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536663-7bbaa778-0515-11e8-946a-132156ceb07f.png)
+Hide Row content from view while editing.
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536654-7b1c1f2c-0515-11e8-9060-3bcc6da150c1.png)
+Edit Row settings (DO NOT USE)
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536653-7b15098a-0515-11e8-99d3-8e53c3aa38a7.png)
+Duplicate Row and all its contents
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536650-7ae118c8-0515-11e8-8688-abc82ba5a606.png)
+Delete Row and all its contents
+
+Each Row automatically includes a Column. And each Column appears as a gray box that holding content. However, because we are not using the Column functionality, it is best to have only ONE Column per Row. The Column options include:
+
+![alt text]()
+Prepend a content element to the Column
+
+![alt text]()
+Edit the Column settings (DO NOT USE)
+
+![alt text]()
+Delete Column
 
 ### Section
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536659-7b68b170-0515-11e8-8761-619096138eb5.png)
+
 “Section“ is root largest container element that allows you to ‘group’ several rows. You can insert section into root canvas only (section element can not be inserted into any other element, including row). All content in the Section element must be contained inside row elements. If add a title to a section, that name will be added to the dropdown list of links at the top of the published page (titled “Sections”), allowing the user to jump to various areas of the story easily from anywhere on the page. 
 left row’s corner) and drag row around (vertical axis).
-A. Drag and drop 
-C. Add an empty row inside the section.
-E. Edit Section settings
-F. Duplicate Section and all its contents
-G. Delete Section and all its contents
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536665-7be43dae-0515-11e8-91f8-ec2408435fef.png)
+Drag and drop 
+
+![alt text]()
+Add an empty row inside the section.
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536654-7b1c1f2c-0515-11e8-9060-3bcc6da150c1.png)
+Edit Section settings
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536653-7b15098a-0515-11e8-99d3-8e53c3aa38a7.png)
+Duplicate Section and all its contents
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536650-7ae118c8-0515-11e8-8688-abc82ba5a606.png)
+Delete Section and all its contents
 
 ## Content Elements
 
 Content elements hold the text and media. To edit the content of these blocks, hover over block and options will appear:
 
-![alt text](https://user-images.githubusercontent.com/13002217/35530254-8dad36d0-0501-11e8-8842-f08c642cd1c5.png)
+![alt text](https://user-images.githubusercontent.com/13002217/35536670-7c3aa644-0515-11e8-916b-b4ed5acdc269.png)
 
 (from Left to Right: Drag and drop, Edit, Duplicate, Delete)
 
 
 ### Post Header
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536666-7bf5cd9e-0515-11e8-93a8-baada036ae7a.png)
+
 This is the first element block that should appear on the page. It contains the Story’s Title and metadata. Options include:
 
 - _Intro_ – textfield (try to stay under 180 characters)
 - _Header Style_ – dropdown
   - Full Width
+![alt text](https://user-images.githubusercontent.com/13002217/35536672-7d053f30-0515-11e8-98dc-1495157c0c24.png)
   - Blocks
+![alt text](https://user-images.githubusercontent.com/13002217/35536673-7d325f42-0515-11e8-8901-3def278ece53.png)
 - _Image Vertical Position_- dropdown
   - Top
   - Middle
@@ -74,9 +115,15 @@ This is the first element block that should appear on the page. It contains the 
 Note: image is pulled from the “Featured Image” section
 
 ### Text Block
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536661-7ba48132-0515-11e8-8434-21eacc4b51fc.png)
+
 A “Text block“ allows you to insert paragraph type text and format it using WYSIWYG editor. Although this block  text block allows adding media(images and videos). Although you have the choice to add media to the text block: DO NOT. Add an image using the Image Block.
 
 ### Blockquote
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536648-7ac18ae4-0515-11e8-8650-e4de3e0150d5.png)
+
 These are pull-quotes from the story. 
 
 - _Content_ – text
@@ -84,17 +131,25 @@ These are pull-quotes from the story.
 - _Blockquote Style_ – dropdown . Use the same style throughout the entire story
   - _Lines_
     - _Accent Color_ – color picker
+![alt text](https://user-images.githubusercontent.com/13002217/35536669-7c204fd8-0515-11e8-9430-0b0687df2673.png)
   - _Quotes_
     - _Accent Color_ – color picker
+![alt text](https://user-images.githubusercontent.com/13002217/35536667-7c04f8dc-0515-11e8-8be2-025bb07d46eb.png)
   - _Highlight_
     - _Colors pairings_ – dropdown
       - _Yellow_
       - _Black_ 
       - _Gray_
       - _Blue_
+![alt text](https://user-images.githubusercontent.com/13002217/35536668-7c13959a-0515-11e8-8ab1-8e68b95f77e7.png)
 
 ### Character Detail
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536649-7ad116a8-0515-11e8-9ca1-874e9b46e0e5.png)
+
 The Character Detail highlights important personalities. This block appears to the right of the text block above
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536677-7dcc8590-0515-11e8-9639-4f5f5ac89d0b.png)
 
 - _Name_ – text
 - _Description_ – text
@@ -104,7 +159,12 @@ The Character Detail highlights important personalities. This block appears to t
   - _Source URL_ – text, optional . A link to the source 
 
 ### Dialogue/Transcript
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536652-7b03d5d4-0515-11e8-8218-7fee109233ec.png)
+
 This element allows you to highlight content such as interviews or transcripts.
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536676-7d7fc714-0515-11e8-9b32-ea9673a6302b.png)
 
 - _Content_ – WYSIWYG editor Please make sure to use the format of [Name]:[Content]
 - _Source Title_ – text, optional A link to the audio file
@@ -113,7 +173,12 @@ This element allows you to highlight content such as interviews or transcripts.
   - _Source URL_ – text, optional . A link to the source 
 
 ### Single Image
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536660-7b781b42-0515-11e8-8dc4-87697513830c.png)
+
 A single image displays an image. The captions are automatically pulled from the images’ meta information.
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536674-7d3ecdea-0515-11e8-89cb-14dd377a0ac9.png)
 
 - _Full Width_ - checkbox  NOTE: If unchecked, the image will appear to the right of the text block above
 - _Image_ – choose from Wordpress Media library, upload your own The caption will be taken from the caption you write when you upload the image to the Media library
@@ -122,13 +187,21 @@ A single image displays an image. The captions are automatically pulled from the
   - _Source URL_ – text, optional . A link to the source  
 
 ### Image Group
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536664-7bc76562-0515-11e8-94cc-c46539a74120.png)
+
 The Image Group displays two related images side by side. The captions are automatically pulled from the images’ meta information.
 
 - _Full Width_ - checkbox  NOTE: If unchecked, the images will appear to the right of the text block above
 - _Image_ – choose from Wordpress Media library, upload your own Choose 2 images. The caption will be taken from the caption you write when you upload the image to the Media library.
 
 ### Text Over Image
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536679-7dea3130-0515-11e8-97b2-5d3855847d7b.png)
+
 This elements allows you to break up the story a little bit by changing the entire reading experience. Text is placed over a large image. Make sure the image is at least 2,000 pixels wide and 1,000 pixels high
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536675-7d4977e0-0515-11e8-95f1-0d448ab66c7f.png)
 
 - _Content_ – WYSIWYG editor
 - _Image_ - choose from Wordpress Media library, upload your own
@@ -139,7 +212,12 @@ This elements allows you to break up the story a little bit by changing the enti
   - _Source URL_ – text, optional . A link to the source 
 
 ### Video Player
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536662-7bac7be4-0515-11e8-9bdd-03d118dd3dc1.png)
+
 An element to hold video. 
+
+![alt text]()
 
 - _Video title (“Widget title”)_ – text
 - _Video link_ – text
@@ -149,7 +227,12 @@ An element to hold video.
   - _Source URL_ – text, optional . A link to the source 
 
 ### Audio Player
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536647-7ab9aa4a-0515-11e8-9647-d90afa12bf6f.png)
+
 An element to hold audio clips. This block appears to the right of the text block above.
+
+![alt text]()
 
 - _Title_ – text
 - _Description_ – text
@@ -160,9 +243,20 @@ An element to hold audio clips. This block appears to the right of the text bloc
   - _Source URL_ – text, optional . A link to the source 
 
 ### Raw HTML
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536656-7b35b5e0-0515-11e8-8e4b-4ac498a70fbf.png)
+
 The iLab will inject code to show data visualizations.
 
 - _HTML_ – text
 - _Full Width_ - checkbox. NOTE: If checked, the content will take up the entire width of the window. If unchecked, the content will appear as wide as the paragraphs.
 
+
+### Empty Space
+
+![alt text](https://user-images.githubusercontent.com/13002217/35536655-7b2686ba-0515-11e8-8d73-ec83c5bad59f.png)
+
+Inject some extra space, just in case.
+
+- _Height in pixels_ 
 
