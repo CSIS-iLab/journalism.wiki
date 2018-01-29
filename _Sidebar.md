@@ -2,35 +2,35 @@
 
 **STRUCTURE**
 
-[Row](Story-Elements#row)
+[Row](Story-Elements#--row)
 
-[Section](Story-Elements#section)
+[Section](Story-Elements#--section)
 
 ***
 
 **CONTENT**
 
-[Audio Player](Story-Elements#audio-player)
+[Audio Player](Story-Elements#--audio-player)
 
-[Blockquote](Story-Elements#blockquote)
+[Blockquote](Story-Elements#--blockquote)
 
-[Character Detail](Story-Elements#character-detail)
+[Character Detail](Story-Elements#--character-detail)
 
-[Image, Single](Story-Elements#single-image)
+[Image, Single](Story-Elements#--single-image)
 
-[Image, Double](Story-Elements#image-group)
+[Image, Double](Story-Elements#--image-group)
 
-[Image, Text Overlay](Story-Elements#text-over-image)
+[Image, Text Overlay](Story-Elements#--text-over-image)
 
-[Post Header](Story-Elements#post-header)
+[Post Header](Story-Elements#--post-header)
 
-[Raw HTML](Story-Elements#raw-html)
+[Raw HTML](Story-Elements#--raw-html)
 
-[Text Block](Story-Elements#text-block)
+[Text Block](Story-Elements#--text-block)
 
-[Transcript](Story-Elements#transcript)
+[Transcript](Story-Elements#--transcript)
 
-[Video Player](Story-Elements#video-player)
+[Video Player](Story-Elements#--video-player)
 
 
 
