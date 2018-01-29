@@ -30,7 +30,7 @@ Drag and drop
 ![alt text](https://user-images.githubusercontent.com/13002217/35536645-7aade71e-0515-11e8-8bb3-628467e9eed7.png)
 Column layout (DO NOT USE)
 
-![alt text]()
+![alt text](https://user-images.githubusercontent.com/13002217/35537526-83a4bffc-0518-11e8-929f-96d99f7d4456.png)
 Add an empty column below. (DO NOT USE)
 
 ![alt text](https://user-images.githubusercontent.com/13002217/35536663-7bbaa778-0515-11e8-946a-132156ceb07f.png)
@@ -47,14 +47,9 @@ Delete Row and all its contents
 
 Each Row automatically includes a Column. And each Column appears as a gray box that holding content. However, because we are not using the Column functionality, it is best to have only ONE Column per Row. The Column options include:
 
-![alt text]()
-Prepend a content element to the Column
-
-![alt text]()
-Edit the Column settings (DO NOT USE)
-
-![alt text]()
-Delete Column
+- Prepend a content element to the Column
+- Edit the Column settings (DO NOT USE)
+- Delete Column
 
 ### Section
 
@@ -66,7 +61,7 @@ left row’s corner) and drag row around (vertical axis).
 ![alt text](https://user-images.githubusercontent.com/13002217/35536665-7be43dae-0515-11e8-91f8-ec2408435fef.png)
 Drag and drop 
 
-![alt text]()
+![alt text](https://user-images.githubusercontent.com/13002217/35537526-83a4bffc-0518-11e8-929f-96d99f7d4456.png)
 Add an empty row inside the section.
 
 ![alt text](https://user-images.githubusercontent.com/13002217/35536654-7b1c1f2c-0515-11e8-9060-3bcc6da150c1.png)
@@ -77,6 +72,10 @@ Duplicate Section and all its contents
 
 ![alt text](https://user-images.githubusercontent.com/13002217/35536650-7ae118c8-0515-11e8-8688-abc82ba5a606.png)
 Delete Section and all its contents
+
+![alt text](https://user-images.githubusercontent.com/13002217/35537548-983b57aa-0518-11e8-9184-c3ff0543d174.png)
+
+(Above: Red is a Section, Blue is a row)
 
 ## Content Elements
 
@@ -149,7 +148,7 @@ These are pull-quotes from the story.
 
 The Character Detail highlights important personalities. This block appears to the right of the text block above
 
-![alt text](https://user-images.githubusercontent.com/13002217/35536677-7dcc8590-0515-11e8-9639-4f5f5ac89d0b.png)
+![alt text](https://user-images.githubusercontent.com/13002217/35537527-83b4e508-0518-11e8-8bcf-77ae419ef9c3.png)
 
 - _Name_ – text
 - _Description_ – text
@@ -217,7 +216,7 @@ This elements allows you to break up the story a little bit by changing the enti
 
 An element to hold video. 
 
-![alt text]()
+![alt text](https://user-images.githubusercontent.com/13002217/35537528-83c196d6-0518-11e8-8734-8617c5e94e42.png)
 
 - _Video title (“Widget title”)_ – text
 - _Video link_ – text
@@ -232,7 +231,7 @@ An element to hold video.
 
 An element to hold audio clips. This block appears to the right of the text block above.
 
-![alt text]()
+![alt text](https://user-images.githubusercontent.com/13002217/35537529-83cf7332-0518-11e8-9921-f4eecee1209d.png)
 
 - _Title_ – text
 - _Description_ – text
