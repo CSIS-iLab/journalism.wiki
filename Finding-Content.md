@@ -26,9 +26,4 @@ The Media Library holds images, audio, and PDF documents. Add meaningful caption
 
 To help keep the Library organized, remember to include a category to each item as well!
 <br><br>
-## User Access
-Each session, students will be given a username and password. Once the post has been published, the username will be deleted. 
 
-Students are given the role of “Student Editor”, which controls which content they can access and change. For example, they cannot change theme information or publish posts. 
-
-While students develop their story, the post will be set to “Private”, and can only be viewed if the student is logged in.
