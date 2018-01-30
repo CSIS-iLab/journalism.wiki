@@ -1,4 +1,4 @@
-### Jump to Page Story
+### Jump to Story Elements
 
 **STRUCTURE**
 
