@@ -125,7 +125,7 @@ These are pull-quotes from the story.
 
 - _Content_ – text
 - _Full Width_ - checkbox.  
-   NOTE: If unchecked, the quote will appear to the right of the text block above
+   NOTE: If unchecked, the quote will appear to the right of the text block directly below (make sure both elements are in the same Column).
 - _Blockquote Style_ – dropdown . Use the same style throughout the entire story
   - _Lines_
     - _Accent Color_ – color picker
@@ -146,7 +146,7 @@ These are pull-quotes from the story.
 
 ### <img src="https://user-images.githubusercontent.com/13002217/35536649-7ad116a8-0515-11e8-9ca1-874e9b46e0e5.png" width="20"> Character Detail
 
-The Character Detail highlights important personalities. This block appears to the right of the text block above
+The Character Detail highlights important personalities. This block appears to the right of the text block directly below (make sure both elements are in the same Column).
 
 <img src="https://user-images.githubusercontent.com/13002217/35538251-1fb496cc-051b-11e8-9076-86b90fd18c8d.png" width="700">
 
@@ -184,7 +184,7 @@ A single image displays an image. The captions are automatically pulled from the
 <img src="https://user-images.githubusercontent.com/13002217/35536674-7d3ecdea-0515-11e8-89cb-14dd377a0ac9.png" width="500"> 
 
 - _Full Width_ - checkbox  
-     NOTE: If unchecked, the image will appear to the right of the text block above
+     NOTE: If unchecked, the image will appear to the right of the text block directly below (make sure both elements are in the same Column).
 - _Image_ – choose from Wordpress Media library, upload your own   
    NOTE: The caption will be taken from the caption you write when you upload the image to the Media library
 - _Include featured Image source info_ – checkbox
@@ -198,7 +198,7 @@ A single image displays an image. The captions are automatically pulled from the
 
 The Image Group displays two related images side by side. The captions are automatically pulled from the images’ meta information.
 
-- _Full Width_ - checkbox  NOTE: If unchecked, the images will appear to the right of the text block above
+- _Full Width_ - checkbox  NOTE: If unchecked, the images will appear to the right of the text block directly below (make sure both elements are in the same Column).
 - _Image_ – choose from Wordpress Media library, upload your own . Choose 2 images.  
    NOTE: The caption will be taken from the caption you write when you upload the image to the Media library.
 
@@ -241,7 +241,7 @@ An element to hold video.
 
 ### <img src="" width="https://user-images.githubusercontent.com/13002217/35536647-7ab9aa4a-0515-11e8-9647-d90afa12bf6f.png"> Audio Player
 
-An element to hold audio clips. This block appears to the right of the text block above.
+An element to hold audio clips. This block appears to the right of the text block directly below (make sure both elements are in the same Column).
 
 <img src="https://user-images.githubusercontent.com/13002217/35538261-23c3eefc-051b-11e8-82af-76957b7ed0a1.png" width="500">
 
