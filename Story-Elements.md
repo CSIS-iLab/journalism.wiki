@@ -2,11 +2,11 @@
 
 **Title** – Google shows up to 70 characters (including spaces) of a page's title in its search results. The title text can be changed at a later date.
 
- **Related Posts (Doubled Up)** - Choose the student authors, order alphabetically by last name.
-
-**Featured Image** – Choose from Wordpress Media library, upload your own This will appear as at the post of the post.
-
 **Excerpt** - This is the page’s description. Google shows up to 370 characters (including spaces) of a page's description in its search results.
+
+ **Related Posts (Doubled Up)** - Select the student authors, order alphabetically by last name.
+
+**Featured Image** – This will appear in the post's header. Images should be chosen and optimized for the header design. 
 
 <br><br>
 ***
@@ -36,7 +36,11 @@ Across the top of a row, tabs include:
 
    <img src="https://user-images.githubusercontent.com/13002217/35536650-7ae118c8-0515-11e8-8688-abc82ba5a606.png" width="30"> Delete Row and all its contents
 
-Each Row automatically includes a Column. And each Column appears as a gray box that holding content. However, because we are not using the Column functionality, it is best to have only ONE Column per Row. The Column options include:
+Each Row automatically includes a Column. However, because we are not using the Column functionality, every column  appears to stretch the entire width of the row. Do not mistake a Column box for a Row box! **Please ensure there is only ONE Column per Row**. 
+
+<img src="https://user-images.githubusercontent.com/13002217/35575916-ab9ab7d0-05ab-11e8-8b06-97b8c331aa7c.png">
+
+The Column options include:
 
 - Prepend a content element to the Column
 - Edit the Column settings (DO NOT USE)
@@ -63,6 +67,10 @@ left row’s corner) and drag row around (vertical axis).
 <br><br>
 **View of backend editor**. Red outlines a Section, Blue outlines a row
 ![alt text](https://user-images.githubusercontent.com/13002217/35537548-983b57aa-0518-11e8-9184-c3ff0543d174.png)   
+
+<br><br>
+**View of backend editor**. Red = Section Options, Blue = Row Options, Green = Column Options
+<img src="https://user-images.githubusercontent.com/13002217/35576480-16a36b52-05ad-11e8-8a8e-38c9c0cdbf11.png">
 
 <br><br><br><br>
 ***
